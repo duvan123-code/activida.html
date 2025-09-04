@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Portafolio personal de [Tu Nombre] con proyectos, blog y contacto.">
+    <meta name="keywords" content="portafolio, HTML, desarrollador, blog, contacto">
+    <meta name="author" content="[Tu Nombre]">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de [Tu Nombre]</title>
+</head>
+<body>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header>
+        <h1>Portafolio de duvan jerez</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#productos">Productos</a></li>
+        </ul>
+    </nav>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <main>
+
+        <!-- SOBRE MÍ -->
+        <section id="inicio">
+            <h2>Sobre mí</h2>
+            <p>Hola, soy duvan, un desarrollador web interesado en crear soluciones digitales eficientes.</p>
+        </section>
+
+        <!-- BLOG -->
+        <section id="blog">
+            <h2>Blog</h2>
+
+            <article>
+                <h3>Mi primer proyecto</h3>
+                <p>Este proyecto consistió en crear una página web básica usando HTML y etiquetas semánticas.</p>
+                <img src="imagen.jpg" alt="Imagen del proyecto">
+            </article>
+
+            <aside>
+                <h4>Notas adicionales</h4>
+                <p>Aprendí sobre la estructura semántica con etiquetas como article, section y aside.</p>
+            </aside>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form>
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <label for="correo">Correo electrónico:</label><br>
+                <input type="email" id="correo" name="correo" required><br><br>
+
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br><br>
+
+                <input type="submit" value="Enviar">
+            </form>
+        </section>
+
+        <!-- MULTIMEDIA -->
+        <section>
+            <h2>Multimedia</h2>
+
+            <h3>Video</h3>
+            <video width="320" controls>
+                <source src="video playa corto mp4.mp4" type="video/mp4">
+                Tu navegador no soporta la etiqueta de video.
+            </video>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="audio.mp3.mp3" type="audio/mp3">
+                Tu navegador no soporta la etiqueta de audio.
+            </audio>
+        </section>
+
+        <!-- PRODUCTOS Y CARRITO -->
+        <section id="productos">
+            <h2>Productos</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Producto A</td>
+                        <td>$10</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Producto B</td>
+                        <td>$20</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Carrito de compras</h3>
+            <ul>
+                <li>Producto A - 1 unidad</li>
+                <li>Producto B - 2 unidades</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>&copy; 2025 [duvan]. tiene todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
